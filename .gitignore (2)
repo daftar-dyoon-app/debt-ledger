@@ -1,0 +1,30 @@
+# Build outputs
+build/
+out/
+*.apk
+*.aab
+*.idsig
+aligned.apk
+
+# Signing material: never commit keys, passwords or signing configs
+*.keystore
+*.jks
+*.p12
+*.pem
+*.p8
+keystore.properties
+signing.properties
+SIGNING.txt
+*.keystore.password
+
+# Local machine / secrets
+local.properties
+.env
+.env.*
+*.secret
+token*.txt
+secrets/
+
+# OS junk
+.DS_Store
+Thumbs.db
